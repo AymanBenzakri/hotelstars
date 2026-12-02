@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import LoadingScreen from './components/LoadingScreen.jsx'
-import GameZone, { GameZoneAdmin, INITIAL_GAME_RESOURCES, isGameSlotAvailable } from './components/GameZone.jsx'
+import GameZone, { GameZoneAdmin } from './components/GameZone.jsx'
+import { INITIAL_GAME_RESOURCES, isGameSlotAvailable } from './components/gameZoneData.js'
 import './App.css'
 
 const STORAGE_KEY = 'hotel-star-data-v1'

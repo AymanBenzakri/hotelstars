@@ -24,12 +24,13 @@ npm run lint
 - Galerie filtrable avec lightbox.
 - Formulaire de contact, inscription et espace client de démonstration.
 - Tableau de bord administrateur local : indicateurs, réservations, chambres et tarifs, clients, comptes, prestations, messages et avis.
+- Game Zone premium : dix espaces et équipements, tarifs en MAD, réservation de sessions de 1 à 4 heures et gestion des créneaux, tarifs et disponibilités dans l’administration.
 - Interface français / anglais / arabe avec direction RTL pour l’arabe (les contenus éditoriaux restent en français).
 - Écran de démarrage premium HOTEL STAR : cercle SVG doré, particules, progression et fondu de sortie d’environ trois secondes.
 
 ## Limites de la démonstration
 
-Les réservations, chambres, messages et comptes sont conservés dans le `localStorage` du navigateur. Les comptes client dérivent un hash de mot de passe dans le navigateur, mais ce stockage local n’est pas une authentification serveur et ne doit pas servir pour des données réelles. L’espace administrateur est un tableau de bord de démonstration accessible depuis le pied de page, sans contrôle d’accès côté serveur.
+Les réservations, sessions Game Zone, équipements, chambres, messages et comptes sont conservés dans le `localStorage` du navigateur. Les créneaux Game Zone sont vérifiés sur cet appareil uniquement ; ils ne sont pas synchronisés entre visiteurs ou appareils. Les comptes client dérivent un hash de mot de passe dans le navigateur, mais ce stockage local n’est pas une authentification serveur et ne doit pas servir pour des données réelles. L’espace administrateur est un tableau de bord de démonstration accessible depuis le pied de page, sans contrôle d’accès côté serveur.
 
 Aucun paiement, envoi d’e-mail, synchronisation entre appareils, disponibilité d’inventaire réel ou protection contre la modification des données n’est configuré. Un backend avec authentification, base de données et prestataire de paiement est nécessaire avant une mise en production.
 
